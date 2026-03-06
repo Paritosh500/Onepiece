@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/onepiece/static/css/main.32b081f3.css",
+    "main.js": "/onepiece/static/js/main.8cc118be.js",
+    "static/js/453.bd2a869a.chunk.js": "/onepiece/static/js/453.bd2a869a.chunk.js",
+    "index.html": "/onepiece/index.html",
+    "main.32b081f3.css.map": "/onepiece/static/css/main.32b081f3.css.map",
+    "main.8cc118be.js.map": "/onepiece/static/js/main.8cc118be.js.map",
+    "453.bd2a869a.chunk.js.map": "/onepiece/static/js/453.bd2a869a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.32b081f3.css",
+    "static/js/main.8cc118be.js"
+  ]
+}
